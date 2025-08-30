@@ -9,5 +9,5 @@
 ## Запуск программы
 ```
 mpicc -o task2 task2.c
-mpirun -np 11 -oversubscribe –with-Å ulfm task2
+mpirun -np 11 -oversubscribe –with-ft ulfm task2
 ```
